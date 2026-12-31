@@ -360,6 +360,17 @@ Result:
 | 2025-12-29 | 79,805.87 | 73,276,998.04 |
 | 2025-12-30 | 71,685.06 | 73,348,683.10 |
 | 2025-12-31 | 66,117.00 | 73,414,800.10 |
+## Recommendations
+
+| Finding | Recommendation | How to measure success |
+|---|---|---|
+| Revenue peaks in November in all three years | Plan stock, staffing and delivery capacity before November, and schedule major campaigns around it | November revenue year over year, and delivery days during the peak |
+| Discounted orders bring in less, with no sign of larger orders | Test smaller or targeted discounts against current ones before changing them everywhere | Total revenue and order count per test group |
+| 6.06% of orders are returned | Break returns down by category and region to find where to act first | Return rate and net revenue |
+| The top 10 customers bring in only 0.04% of revenue | Focus on repeat purchases across the wider customer base rather than a few top buyers | Share of customers with more than one order |
+| Delivery averages about 5 days in every region | Review the delivery process as a whole, since no single region stands out | Average delivery days, return rate and customer rating |
+
+
 ## Analysis Approach
 
 The analysis focuses on key business performance indicators, including:
