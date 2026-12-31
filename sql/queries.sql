@@ -13,7 +13,7 @@ SELECT
 FROM sales
 GROUP BY region
 ORDER BY total_revenue DESC;
--- Oceania generates the highest total revenue among all regions.
+-- Regions perform very similarly; Oceania leads narrowly.
 
 -- 2. Total revenue by product category
 -- Business Question:
@@ -24,7 +24,7 @@ SELECT
 FROM sales
 GROUP BY product_category
 ORDER BY total_revenue DESC;
--- Automotive is the top-performing product category by revenue.
+-- Categories perform very similarly; Automotive leads narrowly.
 
 -- 3. Average Delivery Time by Region
 -- Business Question:
@@ -35,7 +35,7 @@ SELECT
 FROM sales
 GROUP BY region
 ORDER BY avg_delivery_days DESC;
--- North America has the longest average delivery time.
+-- Delivery times are nearly identical across regions.
 
 -- 4. Return Rate Percentage
 -- Business Question:
@@ -58,7 +58,7 @@ SELECT
 FROM sales
 GROUP BY payment_method
 ORDER BY number_of_orders DESC;
--- Credit card is the most commonly used payment method.
+-- Payment methods are used almost equally.
 
 -- 6. Monthly Revenue Trend
 -- Business Question:
@@ -69,7 +69,7 @@ SELECT
 FROM sales
 GROUP BY month
 ORDER BY month;
--- Revenue peaks during November.
+-- Revenue peaks in November in all three years.
 
 -- 7. Impact of Discount on Revenue
 -- Business Question:
@@ -80,7 +80,7 @@ SELECT
 FROM sales
 GROUP BY discount_percent
 ORDER BY discount_percent;
--- Higher discounts are associated with decreased average revenue per order.
+-- Average order revenue falls roughly in line with the discount.
 
 -- 8. Top 10 Customers by Revenue
 -- Business Question:
@@ -92,7 +92,7 @@ FROM sales
 GROUP BY customer
 ORDER BY total_revenue DESC
 LIMIT 10;
--- A small group of customers contributes a significant share of total revenue.
+-- The top 10 customers account for only about 0.04% of revenue.
 
 -- 9. Revenue Growth Rate
 -- Business Question:
@@ -122,7 +122,7 @@ SELECT
 FROM sales
 GROUP BY month
 ORDER BY month;
--- Revenue grows significantly in November.
+-- November is the strongest month.
 
 -- 10. Top 3 Products per Region
 -- Business Question:
