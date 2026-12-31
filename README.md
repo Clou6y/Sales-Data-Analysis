@@ -10,10 +10,10 @@ Source: Kaggle
 Author: Emirhan Akkuş
 
 Link:
-[https://www.kaggle.com/USERNAME/DATASET-NAME](https://www.kaggle.com/datasets/emirhanakku/synthetic-e-commerce-sales-dataset-2025)
+[Synthetic E-Commerce Sales Dataset 2025](https://www.kaggle.com/datasets/emirhanakku/synthetic-e-commerce-sales-dataset-2025)
 
 Note:
-The original dataset is large, so a sample version is included in this repository.
+The results below come from the full dataset, so the sample will give different numbers.
 
 ## Project Objective
 
@@ -26,7 +26,7 @@ The objective of this project is to analyze sales performance across regions, pr
 ## Dataset Description
 Dataset: sales
 
-Number of rows: 100,001  
+Number of rows: 100,000
 Number of columns: 13
 | Column           | Data Type | Description                 |
 | ---------------- | --------- | --------------------------- |
@@ -73,6 +73,7 @@ ALTER TABLE public.sales
 8. Who are the top 10 customers by revenue?
 9. What is the month-over-month revenue growth rate?
 10. What are the top 3 product categories in each region by revenue?
+11. How does cumulative revenue grow over time?
 
 ## Results and Insights
 ### Question 1: What is the total revenue by region?
@@ -94,7 +95,7 @@ Result:
 | South America  | 12,115,717.22 |
 | Africa         | 12,103,363.48 |
 
-Insight: Oceania generates the highest total revenue among all regions.
+Insight: Regions perform very similarly. Oceania leads, only 2.8% above the lowest.
 
 ### Question 2: What is the total revenue by product category?
 ```sql
@@ -116,7 +117,7 @@ Result:
 | Beauty           | 10,372,151.15 |
 | Home             | 10,369,460.61 |
 
-Insight: Automotive is the top-performing product category by revenue.
+Insight: Categories perform very similarly. Automotive leads, only 2% above the lowest.
 
 ### Question 3: In what regions does delivery take the longest on average?
 ```sql
@@ -137,7 +138,7 @@ Result:
 | Europe         | 4.97 |
 | Oceania        | 4.96 |
 
-Insight: North America has the longest average delivery time of 5.02 days.
+Insight: Delivery times are nearly identical across regions (4.96 to 5.02 days).
 
 ### Question 4: What percentage of orders are returned?
 ```sql
@@ -173,7 +174,7 @@ Result:
 | PayPal         | 24,985 |
 | Cash           | 24,710 |
 
-Insight: Credit cards are the most commonly used payment method.
+Insight: Payment methods are used almost equally, with credit cards slightly ahead.
 
 ### Question 6:  How does revenue change month to month?
 ```sql
@@ -205,7 +206,7 @@ Result:
 | 2025-11 | 2,456,581.85 |
 | 2025-12 | 2,083,637.83 |
 
-Insight: Revenue peaks during November.
+Insight: Revenue peaks in November in all three years.
 
 ### Question 7: How do discounts affect revenue?
 ```sql
@@ -225,7 +226,7 @@ Result:
 | 15 | 649.26 |
 | 20 | 614.94 |
 
-Insight: Higher discounts are associated with decreased average revenue per order.
+Insight: Average order revenue falls roughly in line with the discount, with no sign of larger orders.
 
 ### Question 8: Which clients bring in the most money?
 ```sql
@@ -251,7 +252,7 @@ Result:
 | 3de8de21-11d8-4be1-aeb9-c7a5fb0eb61b | 2,676.62 |
 | 0d53257b-67e5-4a26-afbc-bd43af57d32e | 2,671.00 |
 
-Insight: A small group of customers contributes a significant share of total revenue.
+Insight: Revenue is spread widely. The top 10 customers account for only about 0.04% of the total.
 
 ### Question 9: How is revenue growth changing month-over-month?
 ```sql
@@ -293,7 +294,7 @@ Result:
 | 2025-11 | 2,456,581.85 | 2,046,029.51 | 20.07 |
 | 2025-12 | 2,083,637.83 | 2,456,581.85 | -15.18 |
 
-Insight: Revenue grows significantly in November.
+Insight: November is the strongest month. February's lower totals partly reflect its fewer days.
 
 ### Question 10: What are the 3 most profitable product categories in each region?
 ```sql
@@ -355,13 +356,9 @@ Result:
 | 2023-01-04 | 83,437.61 | 257,663.85 |
 | 2023-01-05 | 62,431.85 | 320,095.70 |
 | ... |
-| 2025-09-21 | 75,080.44 | 66,279,135.28 |
-| 2025-09-22 | 62,914.24 | 66,342,049.52 |
-| 2025-09-23 | 55,138.06 | 66,397,187.58 |
-| 2025-09-24 | 57,383.37 | 66,454,570.95 |
-| 2025-09-25 | 61,022.64 | 66,515,593.59 |
-| 2025-09-26 | 58,226.43 | 66,573,820.02 |
-
+| 2025-12-29 | 79,805.87 | 73,276,998.04 |
+| 2025-12-30 | 71,685.06 | 73,348,683.10 |
+| 2025-12-31 | 66,117.00 | 73,414,800.10 |
 ## Analysis Approach
 
 The analysis focuses on key business performance indicators, including:
