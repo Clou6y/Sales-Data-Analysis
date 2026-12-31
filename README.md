@@ -27,6 +27,7 @@ The objective of this project is to analyze sales performance across regions, pr
 Dataset: sales
 
 Number of rows: 100,000
+
 Number of columns: 13
 | Column           | Data Type | Description                 |
 | ---------------- | --------- | --------------------------- |
